@@ -1,6 +1,6 @@
 [Hyjinks](http://github.com/rkoeninger/hyjinks) is a Clojure\[Script\] library for templating, generating and rendering HTML and web pages in various forms, using a consistent API.
 
-### Design Goals
+### Goals Achieved
 
   * Have a set of simple functions for modeling HTML fragments.
   * Be able to intermix Clojure code freely with these library functions.
@@ -12,6 +12,14 @@
     * DOM nodes that can be appended to an existing web page.
     * React.js virtual DOM nodes that can be transparently employed in Om.
     * Whatever else comes up in the future.
+
+### Goals Remaining
+
+  * Would have liked to also support ClojureCLR, but that hasn't been implemented yet.
+  * Also might want to make sure string rendering will work in ClojureScript on Node.js.
+  * Other fixes and enhancements as they come up.
+
+See also the [issues list](http://github.com/rkoeninger/hyjinks/issues).
 
 ### Read Further
 
