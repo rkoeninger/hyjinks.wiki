@@ -15,4 +15,4 @@
 
 ### Read Further
 
-Take a [feature tour](FeatureTour) or read about the [design concepts](DesignConcepts) that went into developing this library. Specific questions might already be answered in the [FAQ](FAQ).
+Take a [feature tour](FeatureTour) or dig into the [implementation details](ImplementationDetails) that went into developing this library. Specific questions might already be answered in the [FAQ](FAQ).
